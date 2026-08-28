@@ -1,0 +1,14 @@
+# Amber config registry — Implementation Spec §6
+# Entries hold no authority until status: promoted (Dev Spec §2 promotion bar)
+
+meaningful_play_threshold_seconds:
+  value: 30
+  status: promoted
+  version: 1
+  promoted_in_loop: 0
+
+session_gap_minutes:
+  value: 30
+  status: promoted
+  version: 1
+  promoted_in_loop: 0
